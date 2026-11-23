@@ -12,8 +12,9 @@ base {
 }
 
 configurations {
-	rusherhackApi
-	rusherhackApi.canBeResolved(true)
+	rusherhackApi {
+		canBeResolved = true
+	}
 	compileOnly.extendsFrom(rusherhackApi)
 	productionRuntime {
 		extendsFrom configurations.minecraftLibraries

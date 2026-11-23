@@ -4,7 +4,7 @@
 
 A [RusherHack](https://rusherhack.org) plugin that shows the contents of shulker boxes in a panel beside any container screen. Click a panel to pick up that shulker.
 
-Supported Minecraft versions: **1.21.4**, **1.21.11**, **26.2**.
+Supported Minecraft versions: **1.21.4**, **1.21.11**, **26.2**, **26.3**.
 
 ## Settings
 
@@ -55,6 +55,7 @@ Copy `rusherhack-loader.jar` to `lib/` (gitignored), then:
 ./gradlew run-1.21.4
 ./gradlew run-1.21.11
 ./gradlew run-26.2
+./gradlew run-26.3
 ```
 
 This builds the plugin, copies it into `versions/<mc>/run/rusherhack/plugins/` and starts a RusherHack dev client. Each version has its own `run/` folder.
