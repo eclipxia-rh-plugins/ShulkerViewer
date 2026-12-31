@@ -1,9 +1,9 @@
 //loom is declared here once so every version project shares the same plugin classloader
 plugins {
 	//obfuscated versions (1.21.x)
-	id 'net.fabricmc.fabric-loom-remap' version '1.19.3' apply false
+	id 'net.fabricmc.fabric-loom-remap' version '1.19.7' apply false
 	//unobfuscated versions (26.x+)
-	id 'net.fabricmc.fabric-loom' version '1.19.3' apply false
+	id 'net.fabricmc.fabric-loom' version '1.19.7' apply false
 }
 
 //short root-level tasks so tools like gradleTui show something sensible instead of
