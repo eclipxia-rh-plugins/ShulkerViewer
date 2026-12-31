@@ -1,5 +1,6 @@
 package org.example;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.core.NonNullList;
 import net.minecraft.world.inventory.Slot;
@@ -160,7 +161,7 @@ public class ShulkerViewer extends ToggleableModule {
 
 	@Subscribe(stage = Stage.PRE)
 	public void mouseClick(EventMouse.Key event){
-		if(event.getButton() == 0 && event.getAction() == 1) {
+		if(event.getButton() == InputConstants.MOUSE_BUTTON_LEFT && event.getAction() == InputConstants.PRESS) {
 			// EventMouse coords may be raw window pixels; convert to GUI-scaled space to match rendering
 			double mouseX = Compat.scaledMouseX(mc);
 			double mouseY = Compat.scaledMouseY(mc);
